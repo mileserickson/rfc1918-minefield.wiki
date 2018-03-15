@@ -20,8 +20,11 @@ Sometimes, users and administrators need to connect from one private network to 
 
 ## Ranges to Avoid
 
-| Subnet              | Start            | End              | Reason                                 |
-| ------------------- | ---------------- | ---------------- | -------------------------------------- |
+| Subnet              | Start            | End            | Reason                                   |
+| ------------------- | ---------------- | -------------- | ---------------------------------------- |
 | 192.168.0.0/24      | 192.168.0.0      | 192.168.0.255  | Default network for home/SOHO routers    |
 | 192.168.1.0/24      | 192.168.1.0      | 192.168.1.255  | Default network for home/SOHO routers    |
-| 172.20.10.0/28      | 172.20.10.0      | 172.20.10.16   | Apple iPhone/iPad Personal Hotspots      |
+| 172.20.10.0/28      | 172.20.10.0      | 172.20.10.15   | Apple iPhone/iPad Personal Hotspots      |
+| 10.0.0.0/24         | 10.0.0.0         | 10.0.0.255     | Commonly used                            |
+| 172.16.0.0/24       | 172.16.0.0       | 172.16.0.255   | Commonly used                            |
+| 10.1.10.0/24        | 10.1.10.0        | 10.1.10.255    | Default network for Comcast routers      |
