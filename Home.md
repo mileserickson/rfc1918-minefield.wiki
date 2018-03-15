@@ -8,7 +8,7 @@ Welcome to the rfc1918-minefield wiki!
 
 * *10.0.0.0/8*
 * *172.x.0.0/16*  (x must be between 16 and 31, inclusive)
-* *192.168.x.0/24*  (x must be between 0 and 254, inclusive)
+* *192.168.x.0/24*  (x must be between 0 and 255, inclusive)
 
 ### Freedom
 
